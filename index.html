@@ -5,11 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valhalla...</title>
     <meta name="description" content="">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
-        <a></a>
-        <nav></nav>
-    </header>
+    <header class="site-header" id="home">
+    <a class="site-logo" href="#home">Software</a>
+    <nav>
+      <!--<input class="menu-toggle visually-hidden" type="checkbox" id="menu-toggle"> para el menú móvil-->
+      <label class="menu-button" for="menu-toggle">Menú</label>
+      <ul class="nav-list">
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#services">Servicios</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+        <li><a href="#testimonials">Opiniones</a></li>
+        <!-- <li><a href="#pricing">Precios</a></li> (Plus)-->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+        <h1 class="hero-title" id="hero-title"><span class="hero-title-accent">Soluciones inteligentes para hacer crecer</span> tu negocio en línea</h1>
+        <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+        <form>
+            <input type="email" placeholder="Correo electrónico" required>
+            <button type="submit">Suscribirse</button>
+        </form>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <header class="section-intro">
+        <p class="section-tag">Nosotros</p>
+        <h2 class="section-title" id="about-title">El mejor lugar para auditar tu software</h2>
+        <p class="section-text">Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+        vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+        concretos para corregir.</p>
+        <a class="btn-primary" href="#services">Conoce más<span aria-hidden="true">&rarr;</span></a>
+      </header>
+      <img class="about-image" src="assets/img/Developer.png" width="600" height="420" loading="lazy" alt="Developer trabajando en un escritorio con múltiples pantallas mostrando código y gráficos.">
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+        <header class="section-intro">
+            <p class="section-tag">Cómo funciona</p>
+            <h2 class="section-title" id="services-title">Acompañamos a equipos en toda Latinoamérica</h2>
+            <p class="section-text">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
+        </header>
+        <ul class="service-list">
+            <li class="service-card">
+            <span class="service-icon"><img src="assets/icons/pulso.svg" width="24" height="24" alt="" loading="lazy"></span>
+            <article>
+                <h3 class="service-title">Publicación</h3>
+                <p class="service-text">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+            </article>
+            </li>
+            <li class="service-card">
+            <span class="service-icon"><img src="assets/icons/grafico-circular.svg" width="24" height="24" alt="" loading="lazy"></span>
+            <article>
+                <h3 class="service-title">Analítica</h3>
+                <p class="service-text">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+            </article>
+            </li>
+            <li class="service-card">
+            <span class="service-icon"><img src="assets/icons/mando.svg" width="24" height="24" alt="" loading="lazy"></span>
+            <article>
+                <h3 class="service-title">Acompañamiento</h3>
+                <p class="service-text">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+            </article>
+            </li>
+        </ul>
+    </section>
+
+    <section id="faq">
+      <h1>Preguntas</h1>
+      <p>Sección de preguntas frecuentes.</p>
+    </section>
+
+    <section id="testimonials">
+      <h1>Opiniones</h1>
+      <p>Sección de opiniones de clientes.</p>
+    </section>
+  </main>
 </body>
 </html>

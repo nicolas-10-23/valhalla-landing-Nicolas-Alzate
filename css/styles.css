@@ -1,0 +1,18 @@
+:root {
+    /* Colors */
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #FF7A1A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+
+    /* Typography */
+    --font-primary: 'Inter', sans-serif;
+
+    /* Border radius */
+    --radius-pill: 999px;
+    --radius-card: 24px;
+}
