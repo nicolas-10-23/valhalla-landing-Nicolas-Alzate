@@ -206,3 +206,397 @@ button, input {
 #hero input::placeholder {
     color: var(--color-muted);
 }
+
+.section {
+    padding: 4rem var(--gutter);
+    scroll-margin-top: 5rem;
+}
+
+.section-intro {
+    max-width: 40rem;
+}
+
+.section-tag {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.25rem 0.875rem;
+    border-radius: var(--radius-pill);
+    background: rgb(214 249 138 / 0.15);
+    color: var(--color-accent);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.section-title {
+    font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.5rem);
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.section-text {
+    margin: 1rem 0 1.5rem;
+    color: var(--color-muted);
+}
+
+.about {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    border-radius: var(--radius-card);
+    object-fit: cover;
+}
+
+.services {
+    text-align: center;
+}
+
+.services .section-intro {
+    margin-inline: auto;
+}
+
+.service-list {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    text-align: left;
+}
+
+.service-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    background: #252F42;
+}
+
+.service-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: var(--color-accent);
+}
+
+.service-icon img {
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+}
+
+.service-title {
+    margin-bottom: 0.35rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.service-text {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+}
+
+.faq {
+    display: grid;
+    gap: 2rem;
+}
+
+.faq-questions {
+    margin-bottom: 1rem;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--color-surface);
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3.5rem;
+    list-style: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 700;
+}
+
+.faq-item[open] summary::after {
+    content: "\2212";
+}
+
+.faq-item summary:hover {
+    color: var(--color-accent);
+}
+
+.faq-item p {
+    padding-bottom: 1rem;
+    color: var(--color-muted);
+}
+
+.newsletter {
+    padding: 1.5rem;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+}
+
+.newsletter-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.form-input {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.25rem;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text);
+}
+
+.form-input::placeholder {
+    color: var(--color-muted);
+}
+
+.form-input:hover {
+    border-color: var(--color-text);
+}
+
+.form-input:user-invalid {
+    border-color: var(--color-error);
+}
+
+.testimonials {
+    scroll-margin-top: 5rem;
+}
+
+.testimonial-list {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-bottom: 0.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.testimonial-card {
+    flex: 0 0 85%;
+    padding: 1.5rem;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    scroll-snap-align: center;
+    scroll-margin-top: 5rem;
+}
+
+.testimonial-card-featured {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-info {
+    display: block;
+}
+
+.author-name {
+    display: block;
+    font-weight: 600;
+}
+
+.author-role {
+    display: block;
+    font-size: 0.8125rem;
+    color: var(--color-muted);
+}
+
+.testimonial-card-featured .author-role {
+    color: var(--color-on-accent);
+}
+
+.testimonial-quote {
+    font-size: 0.9375rem;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.carousel-dots a {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: var(--color-surface);
+    font-size: 0.875rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.carousel-dots a:hover {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.5rem var(--gutter);
+    background: var(--color-footer);
+    color: var(--color-muted);
+    font-size: 0.8125rem;
+    text-align: center;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.footer-nav a {
+    display: inline-block;
+    padding: 0.75rem 0;
+    transition: color 0.2s;
+}
+
+.footer-nav a:hover {
+    color: var(--color-text);
+}
+
+@media (min-width: 768px) {
+
+    .menu-toggle,
+    .menu-button {
+        display: none;
+    }
+
+    .nav-list {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        gap: 1.5rem;
+        padding: 0;
+        background: transparent;
+        border: 0;
+    }
+
+    .nav-list a {
+        padding: 0.5rem 0;
+        font-size: 0.875rem;
+    }
+
+    #hero {
+        padding-block: 7rem;
+    }
+
+    #hero form,
+    .signup-form {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    #hero input,
+    .signup-form .form-input {
+        flex: 1 1 14rem;
+        width: auto;
+    }
+
+    .about,
+    .faq {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .faq {
+        align-items: start;
+    }
+
+    .service-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .testimonial-card {
+        flex-basis: 45%;
+    }
+
+    .site-footer {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .about,
+    .faq {
+        gap: 4rem;
+    }
+
+    .testimonial-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        overflow: visible;
+    }
+
+    .carousel-dots {
+        display: none;
+    }
+}
